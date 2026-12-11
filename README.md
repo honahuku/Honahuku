@@ -1,7 +1,4 @@
 # Honahuku （ほなふく）
-
-分散システム、ネットワーク、可観測性、インフラ自動化に関心があります。
-
 ## Links
 
 - 技術メモと雑記: [blog.honahuku.com](https://blog.honahuku.com/)
@@ -9,11 +6,6 @@
 - 発表資料: [Speaker Deck](https://speakerdeck.com/honahuku)
 - 研究活動: [researchmap](https://researchmap.jp/yosuke_yamakawa)
 - 職務経歴: [LinkedIn](https://www.linkedin.com/in/yosuke-yamakawa/)
-
-## Community
-
-[分散システム集会](https://distributed.connpass.com/)を共同主催しています。  
-VRChat上で分散システムやその周辺技術について話す会です。
 
 ## Outputs
 主な発信活動やスライドは以下にまとめています。
